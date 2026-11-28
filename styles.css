@@ -236,3 +236,18 @@ footer {
     justify-content: center;
   }
 }
+
+.nav a[aria-current="page"] {
+  background: #eaf2fb;
+  border-color: #c5d9ed;
+  font-weight: 600;
+}
+
+.section-link {
+  margin: 14px 0 0;
+}
+
+main.container {
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
