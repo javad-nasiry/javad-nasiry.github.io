@@ -17,21 +17,10 @@
     content="Research, publications, and funded projects by Javad Nasiry."
   >
 
-  <link rel="stylesheet" href="styles.css">
-<style>
-.funding{width:100%;border-collapse:collapse;margin:0 0 2rem;font-size:.94rem}
-.funding th,.funding td{text-align:left;vertical-align:top;padding:.7rem .5rem;border-bottom:1px solid #d5dedc}
-.funding thead th{background:#edf2f1;color:#244750;font-size:.82rem}
-.funding th[scope=row]{font-weight:600}
-.funding small{display:block;color:#52646b;font-weight:400;line-height:1.4;margin-top:.2rem}
-.funding td,.funding thead th:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
-.funding tr>:last-child{text-align:right}
-#grants h3{color:#843746;margin:1.8rem 0 .35rem}
-@media(max-width:560px){.funding{font-size:.82rem}.funding th,.funding td{padding:.6rem .23rem}.funding thead th{font-size:.72rem}.funding small{font-size:.74rem}}
-</style>
+  <link rel="stylesheet" href="styles.css?v=pages-3">
 </head>
 
-<body>
+<body class="interior research-page">
   <a class="skip" href="#main">Skip to content</a>
 
   <header>
@@ -61,8 +50,10 @@
 
     <section id="research">
 
-      <h2>Current Research</h2>
-      <nav class="jump" aria-label="Research sections"><a href="#working">Working papers</a><a href="#publications">Publications</a><a href="#otherpubs">Other publications</a><a href="#awards">Awards</a><a href="#grants">Grants</a></nav>
+      <div class="section-heading">
+        <h2>Current Research</h2>
+        <nav class="jump" aria-label="Research sections"><a href="#working">Working papers</a><a href="#publications">Publications</a><a href="#otherpubs">Other publications</a><a href="#awards">Awards</a><a href="#grants">Grants</a></nav>
+      </div>
 
       <ul class="bullets">
         <li><strong>Fashion and secondhand markets.</strong> I study how retailers
@@ -76,8 +67,10 @@
           projects examine how retailers handle hazardous waste, what limits
           furniture reuse, and how to allocate firefighters as conditions change.</li>
       </ul>
+    </section>
 
-      <h3 id="working">Selected Working Papers</h3>
+    <section id="working">
+      <h2>Selected Working Papers</h2>
 
       <ul class="publist">
         <li>
@@ -101,7 +94,6 @@
           <span class="venue">How much of the variation in psychiatric readmission risk across hospitals can be explained by differences in how long patients stay?</span>
         </li>
       </ul>
-
     </section>
 
     <section id="publications">
